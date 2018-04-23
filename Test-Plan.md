@@ -20,9 +20,7 @@ This document seeks to address:
 * Total efforts required to complete the test
 * When to stop testing and release the software.
 
-## ​1.1.​ Scope
-
-## ​1.2.​ Data
+## ​1.1.​ Data
 
 <table>
   <tr>
