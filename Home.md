@@ -1,3 +1,3 @@
 Welcome to the onty-webmail-ruby wiki!
 
-[The Test Plan](TestPlan)
+[The Test Plan](Test-Plan)
