@@ -4,7 +4,6 @@ onTy Toom <onty@artofsoftware.io>
 
 Last updated 2018-04-04
 
-[[TOC]]
 
 # ​1.​ Intro
 
@@ -13,19 +12,12 @@ This document is a test plan for the Simple Webmail System.
 This document seeks to address:
 
 * Identify software under test
-
 * What and how to test
-
 * Infrastructure required for the software to run
-
 * Skills required to execute the tests
-
 * When to test
-
 * To whom and what to report
-
 * Total efforts required to complete the test
-
 * When to stop testing and release the software.
 
 ## ​1.1.​ Scope
@@ -202,19 +194,14 @@ User can click Read link to view any message.
 Message details are displayed:
 
 * Message ID
-
 * From
-
 * To
-
 * Subject
-
 * Text
 
 System also knows:
 
 * Status: read or unread
-
 * In which folder, and therefore which user owns this message
 
 ### ​2.2.9.​ Mailbox - Send message
@@ -241,12 +228,7 @@ Only rename operation is supported.
 
 User should be able to move messages among any of his/her folders, system or custom.
 
-# ​3.​ Test Cases
-
-Please see in Google drive:
-[https://drive.google.com/open?id=1hxc1LASnJ_M30EnT9Xi47JCnI1yKDrufgPfumXYvEgk](https://drive.google.com/open?id=1hxc1LASnJ_M30EnT9Xi47JCnI1yKDrufgPfumXYvEgk)
-
-# ​4.​ Conclusion
+# 3.​ Conclusion
 
 It is very unlikely that the Simple Webmail System will ever be actually used by anyone to send and receive real email. However, the principles and methodologies we use in this project are real.
 
